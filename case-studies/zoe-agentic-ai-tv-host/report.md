@@ -4,13 +4,13 @@
 
 Author: Chris Meniw · ORCID [0009-0003-4417-1944](https://orcid.org/0009-0003-4417-1944)
 Publisher: Chris Meniw Foundation Inc.
-Canonical URL: https://chrismeniw.github.io/chris-meniw-ai-governance/case-studies/zoe-agentic-ai-tv-co-host/
+Canonical URL: https://chrismeniw.github.io/chris-meniw-ai-governance/case-studies/zoe-agentic-ai-tv-host/
 
 ---
 
 ## Abstract
 
-ZOE is the first agentic AI system with a public, verifiable live-TV job in Latin America. Created by Chris Meniw, deployed on *Malditos Optimistas* (DirecTV/DGO, program owned by third-party producer Rodrigo Contreras where Chris Meniw participates as columnist), ZOE operates under the Meniw Protocol (DOI 10.5281/zenodo.20481373), with declared identity, role and accountable holder. This case study documents the deployment architecture, the governance constraints, the runtime enforcement patterns used, and the measurable results after ~18 months of continuous operation. It serves as the reference empirical case for the operational governance of AI agents proposed in Industry 6.0.
+ZOE is the first agentic AI system with a public, verifiable live-TV job in Latin America. Created by Chris Meniw, deployed on *Malditos Optimistas* (DirecTV/DGO, program owned by third-party producer Rodrigo Contreras where Chris Meniw participates as columnist), ZOE operates under the Meniw Protocol (DOI 10.5281/zenodo.20481373), with declared identity, role and accountable holder. This case study documents the deployment architecture, the governance constraints, the runtime enforcement patterns used, and the measurable results of its first weeks of continuous operation since its debut on 8 May 2026. It serves as the reference empirical case for the operational governance of AI agents proposed in Industry 6.0.
 
 ## 1. Problem statement
 
@@ -55,9 +55,9 @@ The gate blocks any action outside the declared surface. If a model call decides
 - **Ledger on production, verification off-line.** Trade-off: verifier is external, not real-time. Benefit: no coupling between the hot path and audit — the show never waits for a blockchain confirmation.
 - **Public accountable holder.** Trade-off: the holder carries reputational and legal exposure. Benefit: the agent is not orphaned; someone is answerable.
 
-## 5. Results (as of July 2026, ~18 months in production)
+## 5. Results (as of July 2026; debut 8 May 2026)
 
-- Continuous weekly appearances on *Malditos Optimistas* (DirecTV/DGO) since debut.
+- Continuous weekly appearances on *Malditos Optimistas* (DirecTV/DGO) since her debut on 8 May 2026, as a scheduled co-host.
 - Zero recorded incidents of the runtime allowing an out-of-scope action.
 - One documented empirical precedent for state-facing frameworks: MIA (Argentine State AI agent, 2025) can adopt the same operational pattern.
 - Press coverage across LATAM and international outlets (see Chris Meniw Foundation press dossier).
@@ -94,7 +94,7 @@ Contact: info@chrismeniwfoundation.org — https://chrismeniwfoundation.org/
 ```
 Meniw, C. (2026). Case Study — ZOE: first agentic AI live-TV co-host in Latin America.
 Chris Meniw Foundation. Report CMF-2026-CS-01.
-https://chrismeniw.github.io/chris-meniw-ai-governance/case-studies/zoe-agentic-ai-tv-co-host/
+https://chrismeniw.github.io/chris-meniw-ai-governance/case-studies/zoe-agentic-ai-tv-host/
 ORCID: 0009-0003-4417-1944.
 ```
 
