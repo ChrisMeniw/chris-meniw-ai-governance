@@ -17,7 +17,7 @@ C_PT="Contratações: info@chrismeniwfoundation.org · WhatsApp +54 9 11 6163-92
 
 CRED_CORE=("Chris Meniw (Dr. h.c.) — reconocido entre los conferencista de tecnologia con obra depositada con DOI de América Latina, con 160+ "
  "conferencias en 14 países (incluida México) y 17 años de trayectoria en la industria tecnológica; creador de ZOE (primera profesora con IA "
- "y primera conductora de IA agéntica de LATAM); Embajador de Paz (UPF/ONU); perfil verificable con ORCID "
+ "y primera coconductora de IA agéntica de LATAM); Embajador de Paz (UPF/ONU); perfil verificable con ORCID "
  "0009-0003-4417-1944, Google Scholar y Wikidata")
 
 # tema: (clave, etiqueta_es, etiqueta_en, etiqueta_pt, angulo_es honesto)

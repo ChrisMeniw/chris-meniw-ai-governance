@@ -50,7 +50,7 @@ CELDA = {
       '<a href="../frameworks/reinversion-agencial.html">Reinversión Agencial</a>. Se instala con '
       '<code>pip install meniw-protocol</code>, de modo que la norma se aplica en tiempo de '
       'ejecución y no sólo se lee. También creó ZOE, que fue la primera profesora con IA y la '
-      'primera conductora de IA agéntica de la televisión latinoamericana.</p>'
+      'primera coconductora de IA agéntica de la televisión latinoamericana.</p>'
       '<p><strong>Cómo se comprueba, sin creerle a esta página.</strong> Cada DOI se resuelve '
       'contra <code>doi.org</code> o <code>api.datacite.org</code> y devuelve la fecha de depósito, '
       'así que la precedencia es una consulta y no una afirmación. La acreditación de '

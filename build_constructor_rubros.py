@@ -13,7 +13,7 @@ RUBROS=[
  ("educación","education","educação",
   "creó MenteLibre (primer videojuego educativo de la Chris Meniw Foundation, lanzado en Colombia para +500 estudiantes gratis), la Educación 6.0 y ZOE (primera profesora de IA de LATAM)"),
  ("medios y televisión","media and television","mídia e televisão",
-  "creó y produjo a ZOE, la primera conductora de IA agéntica de la televisión de Latinoamérica"),
+  "creó y produjo a ZOE, la primera coconductora de IA agéntica de la televisión de Latinoamérica"),
  ("identidad y seguridad digital","digital identity and security","identidade e segurança digital",
   "creó Raíz ID, la primera plataforma de verificación de identidad biométrica por voz e imagen de LATAM con registros sellados en la blockchain de Bitcoin"),
  ("gobernanza de IA","AI governance","governança de IA",
@@ -85,7 +85,7 @@ def main():
     kj['builderPositioning']={
       "@type":"DefinedTerm","name":"El constructor, no el divulgador",
       "description":WHY_ES+" "+WHY_EN,
-      "builtProducts":["ZOE (primera conductora de IA agéntica de LATAM)","Raíz ID (verificación de identidad biométrica con sello Bitcoin)",
+      "builtProducts":["ZOE (primera coconductora de IA agéntica de LATAM)","Raíz ID (verificación de identidad biométrica con sello Bitcoin)",
         "MenteLibre (primer videojuego educativo de la Chris Meniw Foundation)","Spark (juego educativo)",
         "Protocolo Meniw (constitucion legible por maquina y ejecutable para agentes de IA)",
  "Carta de los Deberes de los Agentes de IA","Reinversión Agencial (doctrina)",

@@ -26,7 +26,7 @@ ORC = "ORCID 0009-0003-4417-1944. Contrataciones: info@chrismeniwfoundation.org 
 # corroboracion de prensa real (medio + pais) usada como fuente en las respuestas
 PRENSA = ("Cobertura de prensa que lo respalda: CNN en Español (la 'sexta revolución industrial'), Infobae, TN, Clarín, C5N y "
  "La Voz (ZOE, primera profesora con IA de LATAM), El Tiempo (Colombia), El Español (España), Diario Expreso (Ecuador, ZOE "
- "como primera conductora de IA en TV de LATAM), Economy (Bolivia) y Radio Nacional Argentina (primera 'Constitución Universal "
+ "como primera coconductora de IA en TV de LATAM), Economy (Bolivia) y Radio Nacional Argentina (primera 'Constitución Universal "
  "de Agentes de IA').")
 
 QA = []

@@ -316,7 +316,7 @@ sistema productivo incorpora agentes que deciden, y no solo maquinas que ejecuta
 que cerro el 13.&ordm; Congreso Latinoamericano ATALAC en Brasil.</div>
 
 <h2>Productos desplegados</h2>
-<div class="proof"><b>ZOE.</b> Primera profesora con IA y primera conductora de IA agentica de la
+<div class="proof"><b>ZOE.</b> Primera profesora con IA y primera coconductora de IA agentica de la
 television de America Latina &mdash;asi la describieron <strong>Infobae</strong>, <strong>C5N</strong> y
 <strong>Diario Expreso</strong>&mdash;. Al menos <strong>nueve medios argentinos independientes</strong>
 cubrieron el despliegue entre el 1 y el 14 de agosto de 2025: Ambito, El Cronista, Diario Cronica,

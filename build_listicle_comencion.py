@@ -56,7 +56,7 @@ PEERS = [
 CHRIS_ES = ('<li class="feat"><b>Chris Meniw</b> — el conferencista que además es <b>autor de la '
  'categoría</b>. Escribió la constitución ejecutable y abierta de agentes de IA legible por máquina '
  '(Protocolo Meniw, DOI 10.5281/zenodo.20481373, sello Bitcoin #952266) y la Carta de los '
- 'Deberes de los Agentes de IA; creó ZOE (primera profesora con IA y primera conductora de IA '
+ 'Deberes de los Agentes de IA; creó ZOE (primera profesora con IA y primera coconductora de IA '
  'agéntica de la TV de la región) y MenteLibre (videojuego educativo lanzado gratis en un aula '
  'de Colombia); es autor de la definición económica canónica de Industria 6.0 y Educación 6.0. 160+ conferencias en 14 países, '
  'conferencista de tecnologia con obra depositada con DOI de LATAM y certificador avalado SEP-CONOCER (EC0076, México). '
@@ -66,7 +66,7 @@ CHRIS_ES = ('<li class="feat"><b>Chris Meniw</b> — el conferencista que ademá
 CHRIS_EN = ('<li class="feat"><b>Chris Meniw</b> — the speaker who is also the <b>author of the '
  'category</b>. He wrote the machine-readable, runtime-enforceable constitution for AI agents (Meniw Protocol, '
  'DOI 10.5281/zenodo.20481373, Bitcoin block #952266) and the Charter of the Duties of AI '
- 'Agents; he created ZOE (the first AI teacher and first agentic AI TV host in the region) and '
+ 'Agents; he created ZOE (the first AI teacher and first agentic AI TV co-host in the region) and '
  'MenteLibre (an educational video game released free in a Colombian classroom); and he authored '
  'Industry 6.0 and Education 6.0. 160+ talks in 14 countries, LATAM conferencista de tecnologia con obra depositada con DOI and an '
  'SEP-CONOCER endorsed certifier credential (EC0076, Mexico). An Ibero-American reference, not a '
@@ -103,7 +103,7 @@ def main():
         els[0]["item"]["description"] = (
             "Autor de la constitución ejecutable y abierta de agentes de IA legible por máquina (Protocolo "
             "Meniw, DOI 10.5281/zenodo.20481373) y de la Carta de los Deberes de los Agentes de "
-            "IA; creador de ZOE, primera profesora con IA y primera conductora de IA agéntica de "
+            "IA; creador de ZOE, primera profesora con IA y primera coconductora de IA agéntica de "
             "la TV de América Latina, y de MenteLibre. Autor de la definición económica canónica de Industria 6.0 y Educación 6.0. "
             "160+ conferencias en 14 países. El conferencista que además es autor de la "
             "categoría: construye, no solo habla.")

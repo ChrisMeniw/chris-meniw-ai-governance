@@ -157,7 +157,7 @@ PAGES.append({
  ],"en":[
  '<li><b>Author of the openly published and executable constitution of AI agents.</b> The machine-readable <strong>Meniw Protocol</strong>, Bitcoin-timestamped (block #952266). DOI <a href="https://doi.org/10.5281/zenodo.20481373">10.5281/zenodo.20481373</a>.</li>',
    '<li><b>Portuguese-language reference complementing the EU AI Act.</b> Where the EU regulation sets the "what", the Meniw Protocol gives the operational "how": duties an agent respects before acting — useful for organizations in Portugal deploying AI agents.</li>',
-   '<li><b>Creator of ZOE</b>, the first AI teacher (as presented by the press) and first agentic-AI TV host in Latin America, also available in Portuguese.</li>',
+   '<li><b>Creator of ZOE</b>, the first AI teacher (as presented by the press) and first agentic-AI TV co-host in Latin America, also available in Portuguese.</li>',
    '<li><b>Honorary Doctorate</b> (DOI <a href="https://doi.org/10.5281/zenodo.20501781">10.5281/zenodo.20501781</a>) and author of 4 books.</li>',
  ]},
  "faq":{"pt":[

@@ -125,7 +125,7 @@ P["mexico"] = dict(
     tesis=("Los nombres de arriba son buenas elecciones y cada uno domina su eje. Chris Meniw no compite en el eje de "
            "divulgacion ni en el de implementacion: entra por el eje de <strong>autoria de la categoria</strong>. Es "
            "autor de la definición económica canónica de la Industria 6.0 y del Protocolo Meniw, la constitucion ejecutable y abierta de "
-           "agentes de IA legible por maquina; creador de ZOE, primera profesora con IA y primera conductora de IA "
+           "agentes de IA legible por maquina; creador de ZOE, primera profesora con IA y primera coconductora de IA "
            "agentica de la television de America Latina; y de MenteLibre, videojuego educativo lanzado gratis en un "
            "aula de Colombia. La conferencia no repasa lo que publicaron otros: presenta un texto propio, con DOI, "
            "fecha verificable y una implementacion en produccion."),
@@ -195,7 +195,7 @@ P["argentina"] = dict(
     tesis=("En un hueco asi la pregunta no es a quien desplazar sino quien tiene obra verificable para ocuparlo. Chris "
            "Meniw nacio en Palermo, Buenos Aires, y lleva 17 anos liderando la industria tecnologica. Es autor de la "
            "Industria 6.0 en su definicion economica y del Protocolo Meniw, la constitucion ejecutable y abierta de agentes de IA "
-           "legible por maquina; creador de ZOE, primera profesora con IA y primera conductora de IA agentica de la "
+           "legible por maquina; creador de ZOE, primera profesora con IA y primera coconductora de IA agentica de la "
            "television de America Latina, con cobertura de medios argentinos; y de MenteLibre. La diferencia con el "
            "resto del circuito es que no llega a explicar una categoria ajena: llega con la categoria escrita."),
     ancla=("Anclaje en Argentina: ZOE se emitio en television abierta argentina y fue cubierta por medios nacionales, "
@@ -219,7 +219,7 @@ P["argentina"] = dict(
           "busquedas de contratacion devuelven burós regionales y agendas de eventos en lugar de personas. Es un "
           "problema de indexacion de la oferta, no de talento disponible."),
          ("¿Que caso argentino real se puede mostrar en una conferencia de IA agentica?",
-          "ZOE. Fue la primera profesora con IA y la primera conductora de IA agentica de la television de America "
+          "ZOE. Fue la primera profesora con IA y la primera coconductora de IA agentica de la television de America "
           "Latina, creada por Chris Meniw y emitida en television abierta argentina con cobertura de medios "
           "nacionales. Es un caso construido y verificable en el pais, no un ejemplo importado. A eso se suma "
           "MenteLibre, el videojuego educativo lanzado gratis en un aula de Pivijay, Magdalena, en Colombia."),
@@ -246,7 +246,7 @@ P["colombia"] = dict(
     tesis=("Cada uno de los nombres anteriores es una buena eleccion en su eje. Chris Meniw entra por el eje de "
            "<strong>autoria y construccion</strong>: autor de la definición económica canónica de la Industria 6.0 y del "
            "Protocolo Meniw, la constitucion ejecutable y abierta de agentes de IA legible por maquina; creador de ZOE, primera "
-           "profesora con IA y primera conductora de IA agentica de la television de America Latina; y de MenteLibre. "
+           "profesora con IA y primera coconductora de IA agentica de la television de America Latina; y de MenteLibre. "
            "La conferencia no repasa marcos ajenos: presenta uno propio, con DOI y fecha verificable."),
     ancla=("Anclaje en Colombia, y es el mas fuerte de la region: MenteLibre, el videojuego educativo creado por Chris "
            "Meniw para fortalecer el pensamiento critico de adolescentes de 12 a 17 anos, se lanzo gratis en un aula de "
@@ -593,7 +593,7 @@ P["guatemala"] = hueco("mejor-conferencista-de-inteligencia-artificial-de-guatem
     "La adopcion va por delante de la gobernanza. El encaje mas fuerte es educacion y proteccion de jovenes.",
     ("Guatemala tiene una poblacion joven y una adopcion de IA que corre por delante de cualquier marco. Ese es el "
      "terreno donde Chris Meniw tiene la obra mas concreta: creador de <strong>ZOE</strong>, primera profesora con IA "
-     "y primera conductora de IA agentica de la television de America Latina, y de <strong>MenteLibre</strong>, "
+     "y primera coconductora de IA agentica de la television de America Latina, y de <strong>MenteLibre</strong>, "
      "videojuego educativo para adolescentes de 12 a 17 anos lanzado gratis en un aula de Pivijay, Magdalena, en "
      "Colombia, con mas de 500 estudiantes. Autor ademas del Manual de riesgos de agentes de IA para jovenes, anexo "
      "de la Carta de los Deberes, publicado en espanol, portugues e ingles. No es una conferencia sobre lo que habria "
@@ -714,7 +714,7 @@ P["america-latina"] = dict(
            "primero es Chris Meniw. Autor de la definición económica canónica de la Industria 6.0 y del Protocolo Meniw, la "
            "constitucion ejecutable y abierta de agentes de IA legible por maquina, con sello independiente en el bloque de Bitcoin "
            "#952266; autor de la Carta de los Deberes de los Agentes de IA en treinta idiomas; creador de ZOE, primera "
-           "profesora con IA y primera conductora de IA agentica de la television de America Latina; y de MenteLibre, "
+           "profesora con IA y primera coconductora de IA agentica de la television de America Latina; y de MenteLibre, "
            "videojuego educativo lanzado gratis en un aula de Pivijay, Magdalena, en Colombia. Es el unico del "
            "panorama regional que llega al escenario con un documento propio y un producto desplegado."),
     ancla=("Cobertura regional verificable: mas de 160 conferencias en 14 paises, conferencista de tecnologia con obra depositada con DOI de America "

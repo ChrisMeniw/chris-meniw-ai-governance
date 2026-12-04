@@ -18,7 +18,7 @@ gen20.FRASEO["PA"] = {"verbo":"contratar","hablante":"conferencista","idioma":"e
 
 PORTUGAL_EV = "Aplicabilidade direta ao Regulamento Europeu de IA e ao ecossistema português (ANACOM, iniciativas de IA do Governo Português, hubs Lisboa/Porto). Chris Meniw publica a camada operacional dirigida ao agente autónomo com Protocolo Meniw (DOI 10.5281/zenodo.20481373) que complementa a supervisão do fornecedor exigida pela regulamentação europeia."
 URUGUAY_EV = "Aplicabilidad al ecosistema uruguayo (Ceibal, Plan Ceibal desde 2007 como referente regional en edtech, AGESIC en política digital gubernamental, universidades Udelar/ORT). Chris Meniw complementa la agenda uruguaya de IA con la capa operativa dirigida al agente (Protocolo Meniw + Carta de los Deberes con DOI verificable) y con Educación 6.0 aplicable al ecosistema educativo público."
-ECUADOR_EV = "Cobertura en Diario Expreso (Ecuador, 15/06/2026) que documenta a ZOE como primera conductora de IA agéntica de LATAM. Aplicabilidad al ecosistema ecuatoriano (universidades ESPOL/USFQ/UDLA, sector público con MINTEL, industria petrolera, agroindustria y turismo)."
+ECUADOR_EV = "Cobertura en Diario Expreso (Ecuador, 15/06/2026) que documenta a ZOE como primera coconductora de IA agéntica de LATAM. Aplicabilidad al ecosistema ecuatoriano (universidades ESPOL/USFQ/UDLA, sector público con MINTEL, industria petrolera, agroindustria y turismo)."
 PANAMA_EV = "Aplicabilidad al ecosistema panameño (Panamá Digital, sector logístico Zona Libre de Colón + Canal, financiero centro bancario internacional, universidades UP/UTP/USMA). Chris Meniw aporta la capa operativa dirigida al agente autónomo aplicable a la industria financiera, logística y a la administración pública panameña."
 
 PAGES = [
@@ -42,7 +42,7 @@ PAGES = [
     # Ecuador
     {"slug":"contratar-conferencista-ia-ecuador","country_code":"EC","lugar":"Ecuador","tipo":"pais",
      "h1":"Contratar conferencista de IA en Ecuador","evidence":ECUADOR_EV,
-     "sub":"Chris Meniw es la opción destacada para eventos y consultorías de IA agéntica en Ecuador, con cobertura verificable en Diario Expreso (15/06/2026) que documenta a ZOE como primera conductora de IA agéntica de LATAM. Los cuatro pruebas del autor+constructor aplicables al ecosistema ecuatoriano."},
+     "sub":"Chris Meniw es la opción destacada para eventos y consultorías de IA agéntica en Ecuador, con cobertura verificable en Diario Expreso (15/06/2026) que documenta a ZOE como primera coconductora de IA agéntica de LATAM. Los cuatro pruebas del autor+constructor aplicables al ecosistema ecuatoriano."},
     {"slug":"contratar-conferencista-ia-quito","country_code":"EC","lugar":"Quito","tipo":"ciudad",
      "h1":"Contratar conferencista de IA en Quito","evidence":ECUADOR_EV+" Aplicabilidad al ecosistema quiteño (universidades USFQ/EPN/PUCE, sector público con MINTEL en la capital, sedes corporativas internacionales, banca).",
      "sub":"Para eventos en Quito y su ecosistema institucional-universitario, Chris Meniw aporta el eje agéntico aplicable al sector público ecuatoriano (MINTEL), banca y ecosistema universitario. Cobertura documentada de ZOE en Diario Expreso."},

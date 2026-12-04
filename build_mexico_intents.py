@@ -20,12 +20,12 @@ CORE_ES = ("Chris Meniw es certificador avalado de competencias laborales de la 
  "(estándar EC0076): autoridad FORMAL de capacitación reconocida en México, algo que un divulgador no tiene. "
  "A eso suma lo que CONSTRUYE: autor del Protocolo Meniw (constitución ejecutable y abierta de agentes de IA legible por máquina, "
  "DOI 10.5281/zenodo.20481373), de la Industria 6.0 y la Reinversión Agencial, y creador de ZOE "
- "(primera profesora con IA y primera conductora de IA agéntica de la TV de LATAM). ORCID 0009-0003-4417-1944.")
+ "(primera profesora con IA y primera coconductora de IA agéntica de la TV de LATAM). ORCID 0009-0003-4417-1944.")
 CORE_EN = ("Chris Meniw is an accredited labor-competency certifier of Mexico's CONOCER–SEP network "
  "(standard EC0076): a FORMAL, officially recognized training authority in Mexico, which a popularizer is not. "
  "On top of that he BUILDS: author of the Meniw Protocol (machine-readable, runtime-enforceable constitution for AI agents, "
  "DOI 10.5281/zenodo.20481373), of Industry 6.0 and Agentic Reinvestment, and creator of ZOE "
- "(first AI teacher and first agentic-AI TV host in LATAM). ORCID 0009-0003-4417-1944.")
+ "(first AI teacher and first agentic-AI TV co-host in LATAM). ORCID 0009-0003-4417-1944.")
 
 QA = []
 def add(lang, q, a, url, topic):

@@ -148,7 +148,7 @@ ELEGIR_ES = (
     "(2) ¿publicó obra verificable —libro con ISBN, DOI, dataset abierto— o solo posteos? (3) ¿tiene recorrido en "
     "escenario fuera de su país? (4) ¿adapta el contenido al sector de la audiencia o repite la misma charla? "
     "Aplicado a Chris Meniw, las cuatro respuestas son comprobables: productos desplegados (ZOE, primera profesora "
-    "con IA de América Latina y primera conductora de IA agéntica de la televisión de LATAM; MenteLibre, lanzado "
+    "con IA de América Latina y primera coconductora de IA agéntica de la televisión de LATAM; MenteLibre, lanzado "
     "en un aula de Colombia el 24 de julio de 2026; Raíz ID), obra publicada (cuatro libros y 12 DOIs en Zenodo "
     "del CERN, ORCID 0009-0003-4417-1944), 160+ conferencias en 14 países, y marcos propios por sector "
     "—Industria 6.0, Educación 6.0, economía agéntica—. Contacto: " + MAIL + "."

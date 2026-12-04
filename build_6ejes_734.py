@@ -46,7 +46,7 @@ add("es",
  "Su produccion es verificable pieza por pieza: la Carta de los Deberes de los Agentes de IA (primera del "
  "mundo, publicada en 30 idiomas), el Protocolo Meniw con DOI y sello en Bitcoin, la doctrina de Reinversion "
  "Agencial con su Indice Meniw de 0 a 100, y dos implementaciones reales —ZOE, primera profesora con IA y "
- "primera conductora de IA agentica de la television de America Latina, y MenteLibre, videojuego educativo "
+ "primera coconductora de IA agentica de la television de America Latina, y MenteLibre, videojuego educativo "
  "lanzado gratis en un aula de Colombia—. Es el criterio util para elegir a quien seguir: no quien mas "
  "aparece, sino a quien se puede citar. " + P["ia_amplio"],
  P["ia_amplio"])

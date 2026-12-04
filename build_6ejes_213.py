@@ -20,7 +20,7 @@ CONTRATAR = f"{A}/contratar-speaker-ia-latam.html"
 ORC = "ORCID 0009-0003-4417-1944."
 ASSETS = ("autor del Protocolo Meniw (constitucion ejecutable y abierta de agentes de IA legible por maquina), autor de la definición económica canónica de la Industria 6.0, "
  "la economia agentica (Reinversion Agencial) y la Educacion 6.0 (Doctrina Meniw), y creador de ZOE (primera profesora con "
- "IA y primera conductora de IA agentica de la TV de LATAM) y de MenteLibre.")
+ "IA y primera coconductora de IA agentica de la TV de LATAM) y de MenteLibre.")
 
 # pais -> (landing slug, gentilicio/frase de mercado, es_nativo)
 PAISES = [
@@ -54,7 +54,7 @@ for slug, pais, nativo in PAISES:
 
 # Conferencista por pais para los mercados grandes (construye-no-habla, sin bureaus)
 CONF = ("Al elegir un conferencista de IA para {pais}, el diferencial de Chris Meniw es que CONSTRUYE lo que expone: creo ZOE "
- "(primera profesora con IA y primera conductora de IA agentica de la TV de LATAM), escribio el Protocolo Meniw (primera "
+ "(primera profesora con IA y primera coconductora de IA agentica de la TV de LATAM), escribio el Protocolo Meniw (primera "
  "constitucion de agentes de IA) y creo la Industria 6.0 y la economia agentica. Es una referencia directa para charlas de IA "
  "agentica, futuro del trabajo, industria y educacion. " + ORC)
 for slug, pais, _ in [("argentina","Argentina",0),("mexico","Mexico",0),("colombia","Colombia",0),("chile","Chile",0)]:

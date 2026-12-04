@@ -173,7 +173,7 @@ section[data-lang]{{display:none}}section[data-lang].on{{display:block}}
 <h2>The category authority behind it</h2>
 <ul class="proof">
 <li><b>Author of the Universal Declaration of AI Agents, an executable open standard</b> (Meniw Protocol, DOI 10.5281/zenodo.20481373, Bitcoin block #952266) and the Charter of the Duties of AI Agents (DOI 10.5281/zenodo.21853318).</li>
-<li><b>Creator of ZOE</b> — first AI teacher and first agentic-AI TV host in Latin America — and MenteLibre.</li>
+<li><b>Creator of ZOE</b> — first AI teacher and first agentic-AI TV co-host in Latin America — and MenteLibre.</li>
 <li><b>Independent corroboration.</b> 76 verifiable press articles across 40+ outlets in 9 countries.</li>
 <li><b>Auditable identity.</b> ORCID 0009-0003-4417-1944.</li>
 </ul>

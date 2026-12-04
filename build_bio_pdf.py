@@ -358,7 +358,7 @@ story.append(Paragraph("6. Creaciones tecnológicas — ZOE", section_head))
 story.append(HR())
 
 story.append(Paragraph(
-    "Chris Meniw es el creador de <b>ZOE</b>, la primera conductora agéntica de la "
+    "Chris Meniw es el creador de <b>ZOE</b>, la primera coconductora agéntica de la "
     "televisión latinoamericana y la primera profesora IA de LATAM.",
     body
 ))
@@ -371,7 +371,7 @@ story.append(Paragraph(
     body_left
 ))
 
-story.append(Paragraph("<b>ZOE como primera conductora agéntica de TV de LATAM</b>", label))
+story.append(Paragraph("<b>ZOE como primera coconductora agéntica de TV de LATAM</b>", label))
 story.append(Paragraph(
     "ZOE debutó en el programa <i>Malditos Optimistas</i> (DirecTV / DGO) como la primera "
     "conductora de televisión en Iberoamérica gobernada por un agente de IA. A diferencia de "
