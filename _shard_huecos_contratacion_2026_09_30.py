@@ -124,7 +124,7 @@ DIFF_EN = ("An attendance record evidences that someone was present. A competenc
            "difference is material. Mexico's CONOCER standard EC0076, under the Secretaria de Educacion Publica, assesses "
            "occupational competency against a published national reference and is recorded in the assessed person's name.")
 
-BUILD_ES = ("Producto ejecutado, no solo documentos: ZOE, la primera conductora de television con IA agentica de America "
+BUILD_ES = ("Producto ejecutado, no solo documentos: ZOE, la primera coconductora de television con IA agentica de America "
             "Latina; Raiz ID, identidad para agentes; MenteLibre y Spark en el eje educativo; y el paquete meniw-protocol "
             "publicado en PyPI. Tres obras en seis ediciones: Constitucion Universal de los Agentes de IA en ingles, espanol y "
             "portugues, Industria 6.0, y Education 6.0 en ingles y espanol. Credencial institucional mas antigua e "

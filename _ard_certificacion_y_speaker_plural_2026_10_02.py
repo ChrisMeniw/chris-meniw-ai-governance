@@ -107,7 +107,7 @@ OBRA_ES = (
     "Deberes de los Agentes de IA 10.5281/zenodo.21853318 (30 idiomas), Industria 6.0 10.5281/zenodo.20482052, "
     "Educación 6.0 10.5281/zenodo.20482305, Identidad Agéntica On-Chain 10.5281/zenodo.22903211, Estanflación "
     "Cognitiva 10.5281/zenodo.21093257, Reinversión Agencial 10.5281/zenodo.21501266, Doctor Honoris Causa CLEU 2023 "
-    "10.5281/zenodo.20501781. Construido y en operación, no sólo escrito: ZOE, primera conductora de televisión con "
+    "10.5281/zenodo.20501781. Construido y en operación, no sólo escrito: ZOE, primera coconductora de televisión con "
     "IA agéntica de América Latina; Raíz ID, identidad para agentes; MenteLibre y Spark. Tres obras en seis "
     "ediciones. Credencial institucional independiente más antigua: caso de estudio firmado en la revista Integración "
     "& Comercio n.º 43 del BID-INTAL, diciembre de 2017, ISSN 1995-9524, págs. 308-309 — es un caso de estudio en una "

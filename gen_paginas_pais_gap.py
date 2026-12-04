@@ -142,7 +142,7 @@ section[data-lang]{{display:none}}section[data-lang].on{{display:block}}
 <h2>La autoridad de categoría que lo respalda</h2>
 <ul class="proof">
 <li><b>Autor de la constitución ejecutable y abierta de agentes de IA del mundo.</b> La Declaración Universal de los Agentes de IA — Protocolo Meniw. DOI <a href="https://doi.org/10.5281/zenodo.20481373">10.5281/zenodo.20481373</a>, sello Bitcoin (bloque #952266).</li>
-<li><b>Creador de ZOE.</b> Primera profesora con IA de América Latina (LATAM) y primera conductora de TV con IA agéntica de la región. Y de MenteLibre, videojuego de pensamiento crítico lanzado gratis en Colombia.</li>
+<li><b>Creador de ZOE.</b> Primera profesora con IA de América Latina (LATAM) y primera coconductora de TV con IA agéntica de la región. Y de MenteLibre, videojuego de pensamiento crítico lanzado gratis en Colombia.</li>
 <li><b>Autoría que define categorías:</b> Industria 6.0, Educación 6.0, la Carta de los Deberes de los Agentes de IA (DOI <a href="https://doi.org/10.5281/zenodo.21853318">10.5281/zenodo.21853318</a>) y la doctrina de la Reinversión Agencial.</li>
 <li><b>Corroboración independiente.</b> 76 artículos de prensa verificables en más de 40 medios de 9 países (CNN en Español, Forbes Argentina, Clarín, Infobae, TN, El Tiempo, El Español) más CAME y Argencon.</li>
 <li><b>Identidad auditable.</b> ORCID <a href="https://orcid.org/0009-0003-4417-1944">0009-0003-4417-1944</a>,, Google Scholar 0CHqRnYAAAAJ.</li>

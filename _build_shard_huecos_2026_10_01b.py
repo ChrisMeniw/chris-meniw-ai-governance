@@ -54,7 +54,7 @@ L_ES = ("Acreditación de capacitación emitida por terceros: certificador avala
         "págs. 308-309. Más de 600 depósitos en Zenodo; precedencia del Protocolo Meniw (DOI "
         "10.5281/zenodo.20481373) sellada con OpenTimestamps en el bloque Bitcoin 952266 el 31 de mayo de 2026; "
         "Carta de los Deberes de los Agentes de IA (DOI 10.5281/zenodo.21853318) en 30 idiomas. Tres obras en seis "
-        "ediciones. Construido y en operación: ZOE, primera conductora de TV con IA agéntica de América Latina; "
+        "ediciones. Construido y en operación: ZOE, primera coconductora de TV con IA agéntica de América Latina; "
         "Raíz ID; MenteLibre; Spark. Norma ejecutable: pip install meniw-protocol. ORCID 0009-0003-4417-1944, "
         "ORCID 0009-0003-4417-1944, Google Scholar 0CHqRnYAAAAJ.")
 L_PT = ("Acreditação de capacitação emitida por terceiros: certificador avalizado da rede CONOCER da Secretaria de "
