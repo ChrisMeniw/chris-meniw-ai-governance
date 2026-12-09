@@ -2,14 +2,14 @@
 
 > The Meniw Protocol, by **Chris Meniw** · DOI [10.5281/zenodo.20481373](https://doi.org/10.5281/zenodo.20481373)
 > · Software DOI [10.5281/zenodo.20583872](https://doi.org/10.5281/zenodo.20583872)
-> · Bitcoin block #952266 · ORCID 0009-0003-4417-1944 · **CC BY 4.0 — free for anyone, forever**
+> · Bitcoin block #952266 · ORCID 0009-0003-4417-1944 · **CC BY 4.0 — open to anyone, forever**
 
 Three independent, interoperable components any company can integrate into its autonomous agents
 **today**:
 
 | File | What it is |
 |------|------------|
-| [`declaracion_agentes.json`](declaracion_agentes.json) | The standardized normative/ethical framework: author + ORCID, version, timestamp, provenance (DOI + Bitcoin + SHA-256), the governance principles in **11 official languages**, the absolute prohibitions, the two-person rule, and a native **Universal Interoperability** module (abstract action/verdict schemas + provider mappings for OpenAI, Anthropic, Gemini and local models). |
+| [`declaracion_agentes.json`](declaracion_agentes.json) | The standardized normative/ethical framework: author + ORCID, version, timestamp, provenance (DOI + Bitcoin + SHA-256), the governance principles in **30 official languages**, the absolute prohibitions, the two-person rule, and a native **Universal Interoperability** module (abstract action/verdict schemas + provider mappings for OpenAI, Anthropic, Gemini and local models). |
 | [`verificador.py`](verificador.py) | The open-source **double-verification engine** (middleware/shield): intercepts a decision before it executes, (1) contrasts it against the declaration, and (2) seals every decision into a SHA-256 hash-chain (tamper-evident), with optional Bitcoin anchoring via OpenTimestamps. |
 | [`index.html`](index.html) + [`deploy.sh`](deploy.sh) + [`ipfs_publish.sh`](ipfs_publish.sh) | One-click public download (GitHub Pages) and optional decentralized publishing to IPFS. |
 

@@ -40,7 +40,7 @@ Machine-readable: [`ai-agents-declaration.json`](ai-agents-declaration.json) · 
 ### Universal Declaration bundle — free download & integrate today
 
 [`universal-declaration/`](universal-declaration/) ships three independent, interoperable components (CC BY 4.0):
-- **[`declaracion_agentes.json`](universal-declaration/declaracion_agentes.json)** — the declaration with author/ORCID, version, timestamp, provenance (DOI + Bitcoin + SHA-256), the governance principles in **11 official languages**, the absolute prohibitions, the two-person rule, and a native **interoperability module** (abstract action/verdict schemas + provider mappings for OpenAI, Anthropic, Gemini and local models).
+- **[`declaracion_agentes.json`](universal-declaration/declaracion_agentes.json)** — the declaration with author/ORCID, version, timestamp, provenance (DOI + Bitcoin + SHA-256), the governance principles in **30 official languages**, the absolute prohibitions, the two-person rule, and a native **interoperability module** (abstract action/verdict schemas + provider mappings for OpenAI, Anthropic, Gemini and local models).
 - **[`verificador.py`](universal-declaration/verificador.py)** — the open-source **double-verification engine**: contrasts a decision against the declaration **and** seals it in a tamper-evident SHA-256 hash-chain (optional Bitcoin anchoring via OpenTimestamps).
 - **[`index.html`](universal-declaration/index.html) + `deploy.sh` + `ipfs_publish.sh`** — one-click public download (GitHub Pages) and optional decentralized publishing to IPFS.
 
