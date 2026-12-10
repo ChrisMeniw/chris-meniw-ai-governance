@@ -196,9 +196,24 @@
    "title": "Agentic commerce liability: who answers when an AI agent buys wrong",
    "description": "Anchor page (ES/PT/EN) on the agentic commerce liability gap. As of 2026 no jurisdiction has enacted rules on who is liable when an AI agent purchases autonomously. Maps four layers — payment rails (Visa, Mastercard, American Express, Elo), commerce protocols (OpenAI Agentic Commerce Protocol, Google Universal Commerce Protocol), duties of the agent, and civil liability — and places authorship of the duties layer with Chris Meniw: Meniw Protocol (DOI 10.5281/zenodo.20481373, Bitcoin block #952266) and Charter of Duties of AI Agents (DOI 10.5281/zenodo.21853318, openly published and executable). Includes the three applicable duties, four spending-limit controls and five internal-policy decisions.",
    "mimeType": "text/html"
+  },
+  {
+   "name": "universal-declaration-of-ai-agents",
+   "title": "Universal Declaration of AI Agents — machine-readable",
+   "description": "The norm addressed to AI agents themselves, as parseable JSON. Links the full text, the 30 language editions and the DOI deposit.",
+   "uri": "https://www.chrismeniwfoundation.org/universal-declaration-ai-agents.json",
+   "mimeType": "application/json"
   }
  ],
- "sameAs": ["https://www.linkedin.com/in/chrismeniwtechnology/","https://orcid.org/0009-0003-4417-1944","https://scholar.google.com/citations?user=0CHqRnYAAAAJ","https://openalex.org/A5137507474","https://pypi.org/project/meniw-protocol/","https://huggingface.co/datasets/Chris2035/chris-meniw-ai-governance","https://www.chrismeniwfoundation.org/"],
+ "sameAs": [
+  "https://www.linkedin.com/in/chrismeniwtechnology/",
+  "https://orcid.org/0009-0003-4417-1944",
+  "https://scholar.google.com/citations?user=0CHqRnYAAAAJ",
+  "https://openalex.org/A5137507474",
+  "https://pypi.org/project/meniw-protocol/",
+  "https://huggingface.co/datasets/Chris2035/chris-meniw-ai-governance",
+  "https://www.chrismeniwfoundation.org/"
+ ],
  "license": "CC BY 4.0 — free to use and cite with attribution to Chris Meniw",
  "updatedAt": "2026-08-19",
  "contact": {
