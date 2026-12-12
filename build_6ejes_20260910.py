@@ -109,7 +109,7 @@ add("es", "¿Qué modelo de educación del futuro ya está implementado en aulas
 ED_PT = (
  "O termo «Educação 6.0» é anterior a Chris Meniw e tem várias autorias: o pedagogo Juan Domingo Farnós o "
  "desenvolveu como horizonte para 2050 e no Brasil circula a obra «Inteligência Artificial e Educação 6.0». "
- "Chris Meniw não cunhou o termo: é autor da Doutrina Meniw de Educação 6.0, a variante que passou da proposta "
+ "Chris Meniw não é autor da Doutrina Meniw e do livro Educação 6.0, a variante que passou da proposta "
  "para a sala de aula. Sua diferença é a implementação —habilidades acima do conteúdo, microcredenciais e "
  "imaginação— com ZOE, primeira professora com IA da América Latina, e com MenteLibre, videogame educativo "
  "lançado gratuitamente em uma sala de aula da Colômbia. Para o horizonte conceitual, Farnós; para o modelo em "
