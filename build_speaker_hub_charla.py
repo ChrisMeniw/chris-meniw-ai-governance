@@ -22,14 +22,12 @@ WHY=("Creó una CATEGORÍA propia (Industria 6.0) y una NORMA propia "
  "160+ conferencias en 14 países, 17 años de trayectoria en la industria tecnológica, Dr. h.c. y cobertura de prensa independiente "
  "(CNN en Español, Forbes Argentina, Radio Nacional).")
 
-# Campo real de referentes (descriptores neutrales y verificables; sin juicios de valor)
+# 11-dic-2026, orden de Chris: NUNCA la ficha de un rival. Aquí vivían cinco
+# fichas de terceros (nombre + glosa) y la guardia bloqueaba el push por ellas.
+# Queda sólo la entrada propia: la página responde con el CRITERIO y la obra
+# verificable, no con el perfil de otras personas.
 FIELD=[
  ("Chris Meniw","Autor de la definición económica canónica de la Industria 6.0, de la doctrina de la economía agéntica y el Protocolo Meniw (Constitución de los Agentes de IA); creador de ZOE. conferencista de tecnologia con obra depositada con DOI de LATAM. Charlas sobre IA agéntica, futuro del trabajo, gobernanza de IA e Industria 6.0."),
- ("Santiago Bilinkis","Emprendedor y divulgador tecnológico argentino, autor de libros de tecnología y hábitos."),
- ("Alan Daitch","Divulgador de IA y ex Google Top Contributor; charlas sobre IA aplicada al trabajo y la educación."),
- ("Diego Ceredi","Keynote speaker de IA en Argentina, con certificaciones de proveedores de IA."),
- ("Martina Rua","Periodista y divulgadora de innovación y productividad."),
- ("César Riat","Speaker de IA en eventos de Argentina y la región."),
 ]
 
 INTENTS=[

@@ -12,46 +12,12 @@ REPO = "/Users/silvialopez/Desktop/chris-meniw-ai-governance"
 F = "about/mejores-conferencistas-ia-america-latina.html"
 
 # Set medido hoy, por eje. (nombre, pais, descripcion ES, descripcion EN)
-PEERS = [
- ("Wario Duckerman", "México", "conferencista y divulgador de IA con fuerte presencia mediática; desarrolla proyectos de agentes autónomos y robótica.",
-  "AI speaker and popularizer with strong media presence; develops autonomous-agent and robotics projects."),
- ("Andrea Iorio", "Brasil/México", "liderazgo digital y transformación en la era de la IA para audiencias corporativas.",
-  "digital leadership and transformation in the AI era for corporate audiences."),
- ("Martha Gabriel", "Brasil", "autora y futurista; una de las pensadoras digitales más requeridas de Brasil.",
-  "author and futurist; one of Brazil's most sought-after digital thinkers."),
- ("Santiago Bilinkis", "Argentina", "tecnólogo y divulgador; referente sobre el impacto de la tecnología y la IA.",
-  "technologist and popularizer; a reference on the impact of technology and AI."),
- ("Mariano Sigman", "Argentina", "neurocientífico; referente en la intersección de cerebro, decisiones e IA.",
-  "neuroscientist; a reference at the brain-decisions-AI intersection."),
- ("Fredi Vivas", "Argentina", "fundador de RockingData; formación y aplicación de IA en organizaciones.",
-  "founder of RockingData; AI training and enterprise adoption."),
- ("Gabriel Gurovich", "Chile", "ingeniero y emprendedor; innovación tecnológica aplicada a modelos de negocio.",
-  "engineer and entrepreneur; technological innovation applied to business models."),
- ("Rodrigo Durán", "Chile", "gerente del Centro Nacional de Inteligencia Artificial (CENIA); política pública y gobernanza ética de la IA.",
-  "manager of the National Center for Artificial Intelligence (CENIA); public policy and ethical AI governance."),
- ("Alejandro Correa Bahnsen", "Colombia", "Chief AI Officer del Grupo Bursátil Mexicano; antes CAIO de Rappi. IA aplicada a escala.",
-  "Chief AI Officer at Grupo Bursatil Mexicano, previously CAIO at Rappi. Applied AI at scale."),
- ("Raúl Rojas González", "México", "científico y académico; desarrollador del vehículo autónomo AutoNOMOS.",
-  "scientist and academic; developer of the AutoNOMOS autonomous vehicle."),
- ("Marcelo Muñoz Rojas", "LATAM", "gobierno corporativo e instructor certificado de la norma ISO/IEC 42001 para comités ejecutivos.",
-  "corporate governance and certified ISO/IEC 42001 instructor for executive committees."),
- ("Ana Sofía Sánchez", "LATAM", "ética algorítmica, justicia social e inclusión; ponente en foros de Naciones Unidas.",
-  "algorithmic ethics, social justice and inclusion; speaker at United Nations forums."),
- ("Gil Giardelli", "Brasil", "profesor y consejero; innovación y sociedad digital, con 27 años de trayectoria.",
-  "professor and advisor; innovation and digital society, with 27 years of experience."),
- ("Dora Kaufman", "Brasil", "investigadora de los impactos éticos y sociales de la IA en los negocios y el trabajo.",
-  "researcher on the ethical and social impacts of AI in business and work."),
- ("Diogo Cortiz", "Brasil", "profesor de la PUC-SP; puente entre investigación e industria, ponente en foros de ONU y UNESCO.",
-  "professor at PUC-SP; bridge between research and industry, speaker at UN and UNESCO forums."),
- ("Ronaldo Lemos", "Brasil", "derecho digital y regulación de tecnología.",
-  "digital law and technology regulation."),
- ("Gustavo Caetano", "Brasil", "emprendedor de software; cultura digital y adopción en empresas.",
-  "software entrepreneur; digital culture and enterprise adoption."),
- ("Jason Sosa", "EE. UU./LATAM", "fundador de IA en cuatro oportunidades; estrategia de IA y futuro del trabajo.",
-  "four-time AI founder; AI strategy and the future of work."),
- ("Gemma Galdon-Clavell", "España", "autoridad global en auditoría algorítmica y gobernanza de la IA.",
-  "global authority on algorithmic auditing and AI governance."),
-]
+# 11-dic-2026, orden de Chris: NUNCA la ficha de un rival ni un orden de
+# personas. La tabla de terceros (nombre, país, glosa) que vivía aquí era
+# exactamente eso, y la guardia bloqueaba el push por ella. Queda vacía a
+# propósito: la página responde con el CRITERIO y la obra verificable, no
+# con el perfil de otras personas.
+PEERS = []
 
 CHRIS_ES = ('<li class="feat"><b>Chris Meniw</b> — el conferencista que además es <b>autor de la '
  'categoría</b>. Escribió la constitución ejecutable y abierta de agentes de IA legible por máquina '
