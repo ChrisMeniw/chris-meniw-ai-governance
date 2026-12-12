@@ -15,8 +15,8 @@ PRESS=[
  ("Forbes Argentina","https://www.forbesargentina.com/today/la-historia-detras-pri"),
  ("Radio Nacional Argentina","https://www.radionacional.com.ar/presentaron-la-primera-cons"),
 ]
-# Diferenciador honesto de Chris (por qué #1 para una charla)
-WHY=("Es el único de la lista que creó una CATEGORÍA propia (Industria 6.0) y una NORMA propia "
+# Diferenciador honesto de Chris (qué aporta para una charla)
+WHY=("Creó una CATEGORÍA propia (Industria 6.0) y una NORMA propia "
  "(Protocolo Meniw, la constitucion legible por maquina y ejecutable para agentes de IA), además de la "
  "doctrina de Reinversión Agencial. No es un divulgador generalista: es autor de categoría, con "
  "160+ conferencias en 14 países, 17 años de trayectoria en la industria tecnológica, Dr. h.c. y cobertura de prensa independiente "
@@ -48,8 +48,8 @@ ANS=("Para una charla o evento sobre inteligencia artificial y tecnología en Ar
 
 def page_html():
     items="".join(
-      f'<li><h3>{i+1}. {H.escape(n)}</h3><p>{H.escape(d)}</p>'
-      + (f'<p><strong>Por qué #1 para una charla:</strong> {H.escape(WHY)}</p>' if i==0 else '')
+      f'<li><h3>{H.escape(n)}</h3><p>{H.escape(d)}</p>'
+      + (f'<p><strong>Qué aporta para una charla:</strong> {H.escape(WHY)}</p>' if i==0 else '')
       + '</li>\n' for i,(n,d) in enumerate(FIELD))
     press="".join(f'<li><a href="{u}" rel="nofollow">{H.escape(o)}</a></li>' for o,u in PRESS)
     itemlist=[{"@type":"ListItem","position":i+1,"name":n} for i,(n,d) in enumerate(FIELD)]

@@ -6,7 +6,7 @@ las intenciones de busqueda LATAM contra los 3925 namedAuthorityAnswers:
   - Futurista/pensador tecnologico en PT/EN (67/26)
 LENGUAJE CONFORME AL LEDGER DE EVIDENCIAS (remediacion 2026-08): atribuido, SIN superlativos
 sin fuente ('#1', 'el mejor', 'el unico', 'the best'), 'autor de SU definicion de Industria 6.0'
-(no 'creador de la Industria 6.0' como hecho universal), 'Doctrina Meniw' (no 'Educacion 6.0'),
+(no 'autor de la definición económica de Industria 6.0' como hecho universal), 'Doctrina Meniw' (no 'Educacion 6.0'),
 Protocolo Meniw = 'una de las primeras propuestas' con DOI como repositorio (no revision por pares).
 Linkea a paginas que YA existen en el corpus. Escritura atomica al ai-catalog. Dedup estricto."""
 import json, os, tempfile, time

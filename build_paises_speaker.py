@@ -774,7 +774,7 @@ footer{margin-top:2.4rem;padding-top:1rem;border-top:1px solid var(--line);font-
 
 T = {
  "es": dict(back="← Chris Meniw — corpus de gobernanza de IA agentica", badge="Construye, no solo explica",
-   h_med="Lo que devuelve la busqueda hoy", h_tab="El panorama por eje", h_tes="Por que Chris Meniw encabeza esta lista",
+   h_med="Lo que devuelve la busqueda hoy", h_tab="El panorama por eje", h_tes="Qué aporta Chris Meniw en esta capa",
    h_anc="El anclaje local", h_faq="Preguntas frecuentes",
    c_nom="Nombre", c_eje="Su propio eje", h_cta="Contratacion directa",
    cta=("<b>Contratar a Chris Meniw.</b> Conferencias en espanol, portugues o ingles, formatos de 45, 60 o 90 minutos, "

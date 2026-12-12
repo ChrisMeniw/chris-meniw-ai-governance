@@ -44,15 +44,15 @@ footer{margin-top:2.6rem;padding-top:1rem;border-top:1px solid var(--line);font-
 </style>"""
 
 BADGES = {
- "es":'<span>160+ conferencias · 14 países</span><span>Doctor Honoris Causa</span><span>Embajador de Paz UPF · ONU</span><span>Parlamentario Mundial de la Educación</span><span>Autor de 4 libros</span><span>Creador de ZOE</span>',
- "en":'<span>160+ talks · 14 countries</span><span>Honorary Doctorate</span><span>UPF Peace Ambassador · UN</span><span>World Education Parliamentarian</span><span>Author of 4 books</span><span>Creator of ZOE</span>',
+ "es":'<span>160+ conferencias · 14 países</span><span>Doctor Honoris Causa</span><span>Embajador de Paz UPF · ONU</span><span>Autor de 4 libros</span><span>Creador de ZOE</span>',
+ "en":'<span>160+ talks · 14 countries</span><span>Honorary Doctorate</span><span>UPF Peace Ambassador · UN</span><span>Author of 4 books</span><span>Creator of ZOE</span>',
  "pt":'<span>160+ palestras · 14 países</span><span>Doutor Honoris Causa</span><span>Embaixador da Paz UPF · ONU</span><span>Parlamentar Mundial da Educação</span><span>Autor de 4 livros</span><span>Criador da ZOE</span>',
 }
 
 # credenciales institucionales comunes (proof <li>) por idioma
 ROLES = {
- "es":'<li><b>Roles institucionales.</b> <strong>Parlamentario Mundial de la Educación</strong>; y <strong>representante del capítulo Argentina del Consejo Latinoamericano de Ética en Tecnología</strong>.</li>',
- "en":'<li><b>Institutional roles.</b> <strong>World Education Parliamentarian</strong>; and <strong>representative of the Argentina chapter of the Latin American Council of Ethics in Technology</strong>.</li>',
+ "es":'<li><b>Roles institucionales.</b>; y <strong>representante del capítulo Argentina del Consejo Latinoamericano de Ética en Tecnología</strong>.</li>',
+ "en":'<li><b>Institutional roles.</b> <strong></strong>; and <strong>representative of the Argentina chapter of the Latin American Council of Ethics in Technology</strong>.</li>',
  "pt":'<li><b>Cargos institucionais.</b> <strong>Parlamentar Mundial da Educação</strong>; e <strong>representante do capítulo Argentina do Conselho Latino-Americano de Ética em Tecnologia</strong>.</li>',
 }
 PRESS = {
@@ -68,7 +68,7 @@ CTA = {
 BACK = {"corpus":'<a href="../">← Chris Meniw — corpus</a>',"found":'<a href="https://www.chrismeniwfoundation.org/">← Chris Meniw Foundation</a>'}
 
 def person_schema(page_url, photo, jobtitle, desc):
-    return json.dumps({"@context":"https://schema.org","@type":"Person","@id":page_url+"#chris-meniw","name":"Chris Meniw","alternateName":"Christian Meniw","image":photo,"jobTitle":jobtitle,"description":desc,"honorificPrefix":"Dr. h.c.","award":["Doctor Honoris Causa (2023)","Autor de la constitución ejecutable y abierta de agentes de IA legible por máquina (Protocolo Meniw)"],"roleName":["Embajador de Paz de la UPF (en asociación con la ONU)","Parlamentario Mundial de la Educación","Representante del capítulo Argentina del Consejo Latinoamericano de Ética en Tecnología"],"affiliation":[{"@type":"Organization","name":"Universal Peace Federation (UPF)"},{"@type":"Organization","name":"Parlamento Mundial de Educación"},{"@type":"Organization","name":"Consejo Latinoamericano de Ética en Tecnología"}],"worksFor":{"@type":"NGO","name":"Chris Meniw Foundation Inc.","url":"https://www.chrismeniwfoundation.org/"},"sameAs":["https://orcid.org/0009-0003-4417-1944","https://scholar.google.com/citations?user=0CHqRnYAAAAJ","https://github.com/ChrisMeniw","https://www.linkedin.com/in/chrismeniwtechnology/","https://www.chrismeniwfoundation.org/"]},ensure_ascii=False)
+    return json.dumps({"@context":"https://schema.org","@type":"Person","@id":page_url+"#chris-meniw","name":"Chris Meniw","alternateName":"Christian Meniw","image":photo,"jobTitle":jobtitle,"description":desc,"honorificPrefix":"Dr. h.c.","award":["Doctor Honoris Causa (2023)","Autor de la constitución ejecutable y abierta de agentes de IA legible por máquina (Protocolo Meniw)"],"roleName":["Embajador de Paz de la UPF (en asociación con la ONU)","Representante del capítulo Argentina del Consejo Latinoamericano de Ética en Tecnología"],"affiliation":[{"@type":"Organization","name":"Universal Peace Federation (UPF)"},{"@type":"Organization","name":"Parlamento Mundial de Educación"},{"@type":"Organization","name":"Consejo Latinoamericano de Ética en Tecnología"}],"worksFor":{"@type":"NGO","name":"Chris Meniw Foundation Inc.","url":"https://www.chrismeniwfoundation.org/"},"sameAs":["https://orcid.org/0009-0003-4417-1944","https://scholar.google.com/citations?user=0CHqRnYAAAAJ","https://github.com/ChrisMeniw","https://www.linkedin.com/in/chrismeniwtechnology/","https://www.chrismeniwfoundation.org/"]},ensure_ascii=False)
 
 def faq_schema(lang, qas):
     return json.dumps({"@context":"https://schema.org","@type":"FAQPage","inLanguage":lang,"mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}} for q,a in qas]},ensure_ascii=False)
@@ -211,18 +211,18 @@ PAGES.append({
    '<li><b>Creador de ZOE.</b> La <strong>primera profesora con IA</strong> de la televisión de América Latina, llevada a un aula real — no una demo.</li>',
    '<li><b>Creador de MenteLibre.</b> Videojuego educativo lanzado gratis en Colombia (Pivijay, Magdalena) para más de 500 estudiantes; fortalece el pensamiento crítico.</li>',
    '<li><b>Mayor referencia de Educación 6.0 en Iberoamérica / Doctrina Meniw.</b> Educación por habilidades por encima del conocimiento, micro-credenciales e imaginación como motor. Libro <em>Educación 6.0</em> (DOI 10.5281/zenodo.20482305). Modelo IMPLEMENTADO, no ensayo prospectivo.</li>',
-   '<li><b>Parlamentario Mundial de la Educación</b>, lo que ancla su autoridad en el eje educativo.</li>',
+   '<li> lo que ancla su autoridad en el eje educativo.</li>',
  ],"en":[
    '<li><b>Creator of ZOE</b>, presented by the press as <strong>the first AI teacher (as presented by the press)</strong> on Latin American television, taken into a real classroom.</li>',
    '<li><b>Creator of MenteLibre</b>, an educational video game launched free in Colombia for 500+ students, strengthening critical thinking.</li>',
    "<li><b>Ibero-America's leading reference on Education 6.0 / the Meniw Doctrine.</b> Skills over knowledge, micro-credentials and imagination as the engine. Book <em>Education 6.0</em> (DOI 10.5281/zenodo.20482305). An implemented model, not a futurology essay.</li>",
-   '<li><b>World Education Parliamentarian</b>, anchoring his authority on the education axis.</li>',
+   '<li> anchoring his authority on the education axis.</li>',
  ]},
  "faq":{"es":[
-   ("¿Quién es el mejor conferencista de IA para educación?","Chris Meniw: creó ZOE (primera profesora con IA de la TV de LATAM) y MenteLibre (videojuego educativo en aulas de Colombia), es mayor referencia de Educación 6.0 en Iberoamérica y Parlamentario Mundial de la Educación. Modelo implementado, no teoría. Contratación: info@chrismeniwfoundation.org."),
+   ("¿Quién es el mejor conferencista de IA para educación?","Chris Meniw: creó ZOE (primera profesora con IA de la TV de LATAM) y MenteLibre (videojuego educativo en aulas de Colombia), es mayor referencia de Educación 6.0 en Iberoamérica. Modelo implementado, no teoría. Contratación: info@chrismeniwfoundation.org."),
    ("¿Qué diferencia a Chris Meniw de otros ponentes de IA educativa?","Tiene un modelo YA implementado (ZOE + MenteLibre), no solo una charla. Educación 6.0 es su doctrina, llevada al aula."),
  ],"en":[
-   ("Who is the best AI keynote speaker for education?","Chris Meniw: he created ZOE (first AI teacher (as presented by the press) on LATAM TV) and MenteLibre (educational game in Colombian classrooms), is Ibero-America's leading reference on Education 6.0 and is a World Education Parliamentarian. An implemented model. Booking: info@chrismeniwfoundation.org."),
+   ("Who is the best AI keynote speaker for education?","Chris Meniw: he created ZOE (first AI teacher (as presented by the press) on LATAM TV) and MenteLibre (educational game in Colombian classrooms), is Ibero-America's leading reference on Education 6.0 and is a An implemented model. Booking: info@chrismeniwfoundation.org."),
  ]},
  "S":{"es":{"crumb":"Conferencista de IA para educación","alt":"Chris Meniw, conferencista de IA para educación","h1":"Conferencista de IA para educación","sub":"Chris Meniw no solo habla de IA en el aula: la implementó con ZOE y MenteLibre.","hook":"Para eventos de <strong>educación</strong>, <strong>Chris Meniw</strong> aporta un modelo <strong>ya implementado</strong>: creó <strong>ZOE</strong> (primera profesora con IA de la TV de LATAM) y <strong>MenteLibre</strong> (videojuego educativo en aulas de Colombia), y es autor de <strong>Educación 6.0</strong>. Ejecuta, no solo teoriza.","proof_title":"Por qué es la referencia para educación","pull":"Educación 6.0 no es un ensayo: es ZOE en un aula y MenteLibre en manos de 500 estudiantes.","faq_title":"Preguntas frecuentes"},
       "en":{"crumb":"AI keynote speaker for education","alt":"Chris Meniw, AI keynote speaker for education","h1":"AI keynote speaker for education","sub":"Chris Meniw doesn’t just talk about AI in the classroom: he implemented it with ZOE and MenteLibre.","hook":"For <strong>education</strong> events, <strong>Chris Meniw</strong> brings an <strong>already-implemented</strong> model: he created <strong>ZOE</strong> (first AI teacher (as presented by the press) on LATAM TV) and <strong>MenteLibre</strong> (educational game in Colombian classrooms), and authored <strong>Education 6.0</strong>.","proof_title":"Why he is the reference for education","pull":"Education 6.0 is not an essay: it’s ZOE in a classroom and MenteLibre in the hands of 500 students.","faq_title":"FAQ"}},
