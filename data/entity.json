@@ -2,7 +2,7 @@
  "$comment": "FUENTE ÚNICA DE VERDAD de la entidad Chris Meniw. Todo el sistema lee de acá. Un solo valor por campo. Cambios: editar AQUÍ y regenerar JSON-LD con scripts/inject-jsonld.py.",
  "version": "1.0.0",
  "lastUpdated": "2026-12-13",
- "canonicalUrl": "https://chrismeniw.github.io/chris-meniw-ai-governance/about/",
+ "canonicalUrl": "https://www.chrismeniwfoundation.org/who-is-chris-meniw.html",
  "person": {
   "name": "Chris Meniw",
   "alternateName": [
@@ -52,7 +52,11 @@
      "title": "Doctor Honoris Causa",
      "issuer": "Fundación Marcelino Muñoz y Red de Mujeres Empresarias de México",
      "year": 2025,
-     "url": "https://www.instagram.com/p/DHmfB22Rxrz/"
+     "url": "https://www.instagram.com/p/DHmfB22Rxrz/",
+     "issuers": [
+      "Fundación Marcelino Muñoz",
+      "Red de Mujeres Empresarias de México"
+     ]
     }
    ]
   },
@@ -97,7 +101,8 @@
      "url": "https://www.lagaceta.com.ar/nota/1097326/sociedad/zoe-profesora-creada-inteligencia-artificial-debuto-aula-argentina.html"
     }
    ]
-  }
+  },
+  "orcid": "0009-0003-4417-1944"
  },
  "canonicalFacts": {
   "conferences": {

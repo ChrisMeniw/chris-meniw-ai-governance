@@ -14,7 +14,10 @@ def build_person_jsonld():
     return {
         "@context": "https://schema.org",
         "@type": "Person",
-        "@id": ENTITY["canonicalUrl"] + "#chris-meniw",
+        # 🔑 El @id es el ORCID, no una URL nuestra: es el identificador que un
+        # motor resuelve solo y el MISMO que ya usaba el arbol de la Fundacion.
+        # Con dos @id distintos, los dos arboles declaraban dos entidades.
+        "@id": "https://orcid.org/" + P["orcid"] if P.get("orcid") else ENTITY["canonicalUrl"] + "#chris-meniw",
         "name": P["name"],
         "alternateName": P["alternateName"],
         "jobTitle": P["jobTitle"],
@@ -29,14 +32,16 @@ def build_person_jsonld():
                 "@type": "EducationalOccupationalCredential",
                 "credentialCategory": "honorary degree",
                 "name": h["title"] + " (honoris causa)",
-                "recognizedBy": {"@type": "Organization", "name": h["issuer"]},
+                "recognizedBy": ([{"@type": "Organization", "name": o} for o in h["issuers"]]
+                                 if h.get("issuers")
+                                 else {"@type": "Organization", "name": h["issuer"]}),
                 "dateCreated": str(h["year"]),
                 "url": h.get("url") or ("https://doi.org/" + h["doi"]),
             }
             for h in P["honoraryDegree"]["items"]
         ],
         "url": P["url"],
-        "mainEntityOfPage": ENTITY["canonicalUrl"],
+        "mainEntityOfPage": ENTITY["canonicalUrl"],   # pagina de la Fundacion
         "image": P["image"],
         "description": P["description"],
         "knowsAbout": P["knowsAbout"],
