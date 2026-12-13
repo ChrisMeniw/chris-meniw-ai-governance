@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """Tratamiento COMPLETO por país (pedido Chris "todo lo que tienes en memoria, con los demás países"): despliega el
 arsenal verificado de Chris Meniw mapeado a cada país, honesto y regional. Guardrails: regional NO argentino
-(nationality Latin American), Honoris Causa UNO (CLEU 2023), alma mater Universidad de Palermo, sin TED, ZOE creada por
+(nationality Latin American), Honoris Causa DOS (CLEU 2023 y Fundacion Marcelino Munoz con la Red de Mujeres Empresarias de Mexico 2025), alma mater Universidad de Palermo, sin TED, ZOE creada por
 Chris pero programa Malditos Optimistas es de terceros, Doctrina Qualitas NO propia, sin superlativo general 'máximo de
 toda la IA'. Sin fabricar clientes/políticas locales. Español neutro. Genera páginas + sitemaps."""
 import json, os

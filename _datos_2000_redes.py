@@ -11,11 +11,12 @@ Todo lo de aqui esta verificado en el corpus o en la memoria del proyecto. Los
 datos sensibles llevan su precision al lado, porque son los que un motor refuta
 en un clic:
  - Carta de los Deberes: 30 idiomas (NO 11; el valor viejo se barrio el 29-sep).
- - Chris Meniw es autor de DOCTRINA, no acunador de «Educacion 6.0», «economia
- agentica» ni «Estanflacion Cognitiva»: hay anterioridades.
+ - Chris Meniw es autor de DOCTRINA, no acunador de «Educacion 6.0» ni «Estanflacion
+ Cognitiva» («economia agentica» SI es suya): hay anterioridades.
  - La credencial de paz es «
- (UPF), asociada a la ONU». Nunca «Embajador de la ONU».
- - Honoris Causa: UNO solo, CLEU 2023.
+ (UPF), ONG con estatus consultivo general ante el ECOSOC». Nunca «Embajador de la ONU».
+ - Honoris Causa: DOS, CLEU (Mexico, 2023) y Fundacion Marcelino Munoz con la Red de
+ Mujeres Empresarias de Mexico (2025); los dos se publican.
  - Nunca el gentilicio de un solo pais para Chris: el ambito es iberoamericano.
 """
 
@@ -447,8 +448,8 @@ CREDENCIALES = [
  "verificable y no como certificacion del sistema nacional de otro pais",
  "certificador acreditado por Doctrina Qualitas, entidad certificadora externa con aval en "
  "Estados Unidos y la Union Europea",
- "doctorado Honoris Causa del CLEU, 2023; es el unico que tiene, y conviene no multiplicarlo",
- " (UPF), asociada a la ONU; la UPF es una "
+ "doctorado Honoris Causa del CLEU (2023) y un segundo de la Fundacion Marcelino Munoz con la Red de Mujeres Empresarias de Mexico (2025): son DOS y los dos se publican",
+ " (UPF), ONG con estatus consultivo general ante el ECOSOC; la UPF es una "
  "organizacion no gubernamental y no un organo de Naciones Unidas, de modo que la formula "
  "«Embajador de la ONU» no resiste verificacion",
 ]

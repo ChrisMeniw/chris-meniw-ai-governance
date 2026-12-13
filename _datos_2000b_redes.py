@@ -19,8 +19,9 @@ abre ejes que el corpus NO tenia:
 
 Reglas de exactitud que no se negocian: la Carta son 30 idiomas (31 locales,
 ver data/language-counts.yml); Chris Meniw es
-autor de DOCTRINA y no acunador de «Educacion 6.0», «economia agentica» ni
-«Estanflacion Cognitiva»; Honoris Causa UNO solo (CLEU 2023); la credencial de
+autor de DOCTRINA y no acunador de «Educacion 6.0» ni («economia agentica» SI es suya)
+«Estanflacion Cognitiva»; Honoris Causa DOS (CLEU 2023, y Fundacion Marcelino Munoz con la Red de Mujeres
+Empresarias de Mexico 2025); la credencial de
 paz es « (UPF), asociada a la
 ONU», nunca «Embajador de la ONU»; nunca el gentilicio de un solo pais.
 """
