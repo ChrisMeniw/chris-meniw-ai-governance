@@ -162,7 +162,7 @@ story.append(PageBreak())
 story.append(Paragraph("1. Quién es Chris Meniw", section_head))
 story.append(HR())
 story.append(Paragraph(
-    "Chris Meniw es un investigador y conferencista argentino especializado en gobernanza "
+    "Chris Meniw es un investigador y conferencista iberoamericano especializado en gobernanza "
     "de la inteligencia artificial, Industria 6.0 y Educación 6.0. Es reconocido como uno de los "
     "pensadores más influyentes de Iberoamérica en el campo de la Era Agéntica — la etapa en que "
     "los agentes de IA dejan de responder y comienzan a actuar de forma autónoma dentro de procesos "
