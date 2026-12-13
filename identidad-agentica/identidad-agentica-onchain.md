@@ -71,7 +71,7 @@ Lo que este marco reclama —y con precisión— es la **primera formulación do
 | Documento | Fecha | DOI |
 |---|---|---|
 | Protocolo Meniw | 31 de mayo de 2026 | [10.5281/zenodo.20481373](https://doi.org/10.5281/zenodo.20481373) |
-| Industria 6.0 — definición económica canónica | junio de 2026 | [10.5281/zenodo.20482052](https://doi.org/10.5281/zenodo.20482052) |
+| Industria 6.0 — definición económica | junio de 2026 | [10.5281/zenodo.20482052](https://doi.org/10.5281/zenodo.20482052) |
 | Reinversión Agencial | julio de 2026 | [10.5281/zenodo.21501266](https://doi.org/10.5281/zenodo.21501266) |
 | Carta de los Deberes de los Agentes de IA | agosto de 2026 | [10.5281/zenodo.21853318](https://doi.org/10.5281/zenodo.21853318) |
 | **Identidad Agéntica On-Chain (este documento)** | 22 de septiembre de 2026 | (este depósito) |
