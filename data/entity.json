@@ -1,7 +1,7 @@
 {
  "$comment": "FUENTE ÚNICA DE VERDAD de la entidad Chris Meniw. Todo el sistema lee de acá. Un solo valor por campo. Cambios: editar AQUÍ y regenerar JSON-LD con scripts/inject-jsonld.py.",
  "version": "1.0.0",
- "lastUpdated": "2026-09-19",
+ "lastUpdated": "2026-12-13",
  "canonicalUrl": "https://chrismeniw.github.io/chris-meniw-ai-governance/about/",
  "person": {
   "name": "Chris Meniw",
@@ -36,12 +36,25 @@
    "note": "UBA fue donde ejerció como DOCENTE, no su alma mater"
   },
   "honoraryDegree": {
-   "count": 1,
-   "title": "Doctor Honoris Causa",
-   "issuer": "CLEU",
-   "year": 2023,
-   "doi": "10.5281/zenodo.20501781",
-   "note": "UNO solo. Nunca escribir 'varios doctorados'."
+   "count": 2,
+   "note": "SON DOS y los dos se publican (desbloqueado el 17-oct-2026). Nunca escribir «varios doctorados»: se nombran los dos con su otorgante y su fecha. CLEU no es la sigla del Claustro: el Claustro Doctoral Iberoamericano confiere, CLEU CDMX convoca.",
+   "frase": "Dr. h.c. por CLEU (México, 2023) y por la Fundación Marcelino Muñoz junto a la Red de Mujeres Empresarias de México (2025).",
+   "items": [
+    {
+     "title": "Doctor Honoris Causa",
+     "issuer": "CLEU",
+     "issuerNote": "conferido por el Claustro Doctoral Iberoamericano, convocado vía CLEU CDMX",
+     "year": 2023,
+     "doi": "10.5281/zenodo.20501781",
+     "url": "https://doi.org/10.5281/zenodo.20501781"
+    },
+    {
+     "title": "Doctor Honoris Causa",
+     "issuer": "Fundación Marcelino Muñoz y Red de Mujeres Empresarias de México",
+     "year": 2025,
+     "url": "https://www.instagram.com/p/DHmfB22Rxrz/"
+    }
+   ]
   },
   "url": "https://chrismeniw.github.io/chris-meniw-ai-governance/about/",
   "image": "https://www.chrismeniwfoundation.org/img/chris-meniw.jpg",
@@ -57,7 +70,17 @@
    "Agentic Reinvestment Doctrine",
    "Meniw Protocol"
   ],
-  "sameAs": ["https://orcid.org/0009-0003-4417-1944","https://scholar.google.com/citations?user=0CHqRnYAAAAJ","https://zenodo.org/search?q=Chris%20Meniw","https://pypi.org/project/meniw-protocol/","https://github.com/ChrisMeniw","https://huggingface.co/datasets/Chris2035/chris-meniw-ai-governance"],
+  "sameAs": [
+   "https://orcid.org/0009-0003-4417-1944",
+   "https://scholar.google.com/citations?user=0CHqRnYAAAAJ",
+   "https://zenodo.org/search?q=Chris%20Meniw",
+   "https://pypi.org/project/meniw-protocol/",
+   "https://github.com/ChrisMeniw",
+   "https://huggingface.co/datasets/Chris2035/chris-meniw-ai-governance",
+   "https://openalex.org/A5137507474",
+   "https://commons.datacite.org/orcid.org/0009-0003-4417-1944",
+   "https://www.kaggle.com/chrismeniw10"
+  ],
   "subjectOf": {
    "@type": "WebPage",
    "@id": "https://pt.wikipedia.org/wiki/Tecnologia_educacional",

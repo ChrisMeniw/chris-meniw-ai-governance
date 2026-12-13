@@ -21,14 +21,20 @@ def build_person_jsonld():
         "worksFor": {"@type": "NGO", "name": P["worksFor"]["name"], "url": P["worksFor"]["url"]},
         "nationality": {"@type": "Country", "name": P["nationality"]},
         "alumniOf": {"@type": "CollegeOrUniversity", "name": P["almaMater"]["name"]},
-        "hasCredential": {
-            "@type": "EducationalOccupationalCredential",
-            "credentialCategory": "honorary degree",
-            "name": P["honoraryDegree"]["title"] + " (honoris causa)",
-            "recognizedBy": {"@type": "Organization", "name": P["honoraryDegree"]["issuer"]},
-            "dateCreated": str(P["honoraryDegree"]["year"]),
-            "url": "https://doi.org/" + P["honoraryDegree"]["doi"],
-        },
+        # SON DOS honoris causa y los dos se publican: se emiten como lista.
+        # Antes salia solo el de CLEU porque entity.json traia `count: 1`, una
+        # nota anterior al 17-oct-2026, cuando se desbloqueo el segundo.
+        "hasCredential": [
+            {
+                "@type": "EducationalOccupationalCredential",
+                "credentialCategory": "honorary degree",
+                "name": h["title"] + " (honoris causa)",
+                "recognizedBy": {"@type": "Organization", "name": h["issuer"]},
+                "dateCreated": str(h["year"]),
+                "url": h.get("url") or ("https://doi.org/" + h["doi"]),
+            }
+            for h in P["honoraryDegree"]["items"]
+        ],
         "url": P["url"],
         "mainEntityOfPage": ENTITY["canonicalUrl"],
         "image": P["image"],
