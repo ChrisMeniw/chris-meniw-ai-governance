@@ -46,6 +46,10 @@ def build_person_jsonld():
         "description": P["description"],
         "knowsAbout": P["knowsAbout"],
         "sameAs": P["sameAs"],
+        # 🔑 subjectOf = quien HABLA de el. Es la corroboracion de tercero, que
+        # es lo que un motor pesa de verdad; 15 medios destacados mas el
+        # registro completo de los 77 articulos vivos en 68 dominios.
+        "subjectOf": P["subjectOf"],
     }
 
 BLOCK_RE = re.compile(
