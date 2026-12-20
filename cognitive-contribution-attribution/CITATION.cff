@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+title: >-
+  Cognitive Contribution Attribution: a standard for recording and tracing
+  identifiable human contributions to the training of artificial intelligence systems
+message: "If you use or cite this standard, please cite the deposited version."
+type: software
+abstract: >-
+  No jurisdiction in the world requires recording which identifiable people
+  contributed the content, judgment or data that trained an AI model. The EU AI Act
+  reaches the top 10% of scraped domains, California AB 2013 a per-dataset summary,
+  Colorado SB 26-189 a description of data categories. All stop short of the person.
+  Attribution is already technically standardised (Croissant 1.1 with W3C PROV-O,
+  the CAWG Identity Assertion over C2PA, Data Shapley). This eight-article standard
+  supplies the missing legal duty: the operator of an AI system must record and
+  attribute whose cognitive contribution trained it, and be able to prove it.
+authors:
+  - family-names: Meniw
+    given-names: Chris
+    orcid: "https://orcid.org/0009-0003-4417-1944"
+    affiliation: Chris Meniw Foundation Inc.
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25428212
+    description: Concept DOI — always resolves to the latest version
+repository: "https://github.com/ChrisMeniw/cognitive-contribution-attribution"
+url: "https://doi.org/10.5281/zenodo.25428212"
+license: CC-BY-4.0
+version: "1.1"
+date-released: "2026-12-19"
+keywords:
+  - training data attribution
+  - data provenance
+  - AI governance
+  - workers rights
+  - traceability
+  - Croissant
+  - PROV-O
+  - C2PA
+  - Data Shapley
